@@ -1,0 +1,1 @@
+pseudo code for redux store state
