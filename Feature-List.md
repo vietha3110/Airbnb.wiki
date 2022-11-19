@@ -5,6 +5,6 @@
 * Only logged-in users can access certain features such as create spots, make bookings, leave reviews... 
 * Users can log out account anytime!
 
-#SPOTS 
+# SPOTS 
 
-#REVIEWS
+# REVIEWS
