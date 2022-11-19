@@ -1,1 +1,2 @@
-Welcome to the Airbnb wiki!
+# Welcome to the Airbnb wiki!
+Haairbnb is a website clone, inspired by Airbnb. Haairbnb is an online booking app that lets the user listing their house/condo for vacation rentals and tourism activities. Currently, user can create, update, delete and view their listing and also leave a review to other spots.(Reservation feature is coming soon.)
