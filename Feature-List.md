@@ -6,5 +6,14 @@
 * Users can log out account anytime!
 
 # SPOTS 
+* Haairbnb is a c2c online marketplace platform for house & condo booking where user can able to create the spots for rental and also make bookings from other spots. After create a spot successfully, host (user create a spot) can update the spot's information (spot name, address, ...) whenever they want or even delete the spot. 
+* Only logged in user are able to create spots at the spot creation page and become a host. Only spot's host can update/delete their spot in the manage listing page. 
+* Other users can only view the spots in the homepage and in the spot's detail page.
 
 # REVIEWS
+* Haairbnb allows users to explore all spots in the platform and only logged-in users can leave a review at the spot. 
+* A user can leave only 1 review per spot. 
+* Only users that created the review can delete their reviews! Other users can view the reviews at the spot's detail page.
+
+#Comming features: 
+* Booking! 
