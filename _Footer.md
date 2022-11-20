@@ -1,0 +1,1 @@
+![Airbnb Clone - DB diagram](https://github.com/vietha3110/Airbnb/blob/main/backend/airbnb_dbdiagram.png)
