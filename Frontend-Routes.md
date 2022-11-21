@@ -4,5 +4,5 @@ HomePage
 Spot's Detail Page
 # /spots/new 
 Create new spot
-#/spots/hosting 
+# /spots/hosting 
 Manage listing
