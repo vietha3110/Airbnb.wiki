@@ -16,7 +16,7 @@ store = {
        Owner: {
          ownerData,
        },
-  }, }
+  }, },
 
   reviews: {spot: {[reviewId]: {
       reviewData,
