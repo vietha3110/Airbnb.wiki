@@ -1,11 +1,29 @@
 # Airbnb Store Shape 
 
+``` js 
 store = {
 
   session: {user: {} }, 
 
-  spots: {allSpots: {}, singleSpot: {} }
+  spots: {
+    allSpots: {
+     [spotId]: {
+       spotData,
+    }, 
+    singleSpot: {
+       spotData,
+       SpotImages: [imagesData],
+       Owner: {
+         ownerData,
+       },
+  }, }
 
-  reviews: {spot: {}}
-
-}
+  reviews: {spot: {[reviewId]: {
+      reviewData,
+      User: {
+        userData,
+      },     
+      ReviewImages: [imagesData],
+    }}}
+};
+```
