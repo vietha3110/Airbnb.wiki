@@ -24,6 +24,6 @@ store = {
         userData,
       },     
       ReviewImages: [imagesData],
-    }}}
+    }}
 };
 ```
